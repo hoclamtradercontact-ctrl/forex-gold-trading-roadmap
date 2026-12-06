@@ -5,7 +5,7 @@ A structured, free educational roadmap for independent retail traders learning F
 ## 5-Level Learning Path
 
 1. **Level 1 — Market Foundations & Risk Control**
-   Learn currency pairs, pip values, spreads, sessions, position sizing, and drawdown control. Start with the [Structured Learning Path](https://hoclamtrader.com/en/learning-path) and [Risk Management Guide](https://hoclamtrader.com/en/risk-management).
+   Learn currency pairs, pip values, spreads, sessions, position sizing, and drawdown control. Start with the [Structured Learning Path](https://hoclamtrader.com/en/trading-learning-path/) and [Risk Management Guide](https://hoclamtrader.com/en/risk-management).
 2. **Level 2 — Core Price Action & Market Structure**
    Master support/resistance, trend structure, candlestick context, and multi-timeframe analysis in the [Price Action Hub](https://hoclamtrader.com/en/price-action).
 3. **Level 3 — Smart Money Concepts (SMC / ICT)**
